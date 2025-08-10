@@ -1,0 +1,42 @@
+.charts-container {
+  padding: 1.5rem;
+  color: #ffffff;
+}
+
+.month-selector {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  background: #422323;
+  color: #e0e0e0;
+  border: 1px solid #b5b3b3;
+  border-radius: 8px;
+}
+
+.chart-visuals {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.chart-box {
+  background: #312e2e;
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+  width: 60%;
+  max-width: 320px;
+}
+
+.monthly-bar-graphs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.no-data {
+  margin-top: 1rem;
+  font-style: italic;
+  color: #e5e0e0;
+}
+

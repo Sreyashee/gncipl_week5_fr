@@ -11,7 +11,7 @@ const ExpenseChart = () => {
 
   useEffect(() => {
     const fetchExpenses = async () => {
-      const res = await axios.get('http://localhost:5000/api/expenses');
+      const res = await axios.get('https://gncipl-week5.onrender.com/api/expenses');
       setExpenses(res.data);
     };
     fetchExpenses();

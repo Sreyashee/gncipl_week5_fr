@@ -1,0 +1,116 @@
+.daily-expense-section {
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  margin-top: 30px;
+}
+
+.daily-expense-title {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.empty-message {
+  font-style: italic;
+  text-align: center;
+}
+
+.daily-expense-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.expense-card {
+  border-radius: 10px;
+  padding: 20px;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.expense-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.expense-card p {
+  margin: 6px 0;
+}
+
+.delete-expense-button {
+  background-color: #942727;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.delete-expense-button:hover {
+  background-color: #d90000;
+}
+.edit-expense-button {
+  background-color: #8b4d59; /* Green */
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  margin-top: 8px;
+  margin-left: 18px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.edit-expense-button:hover {
+  background-color: #38848e; /* Darker green on hover */
+}
+
+.edit-expense-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.edit-expense-form input,
+.edit-expense-form select {
+  padding: 6px;
+  font-size: 14px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background-color: #864343;
+  color: #e0e0e0;
+}
+
+.edit-expense-form button {
+  margin-top: 5px;
+  padding: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.edit-expense-form .save-button {
+  background-color: #c18787;
+  color: white;
+  border: 2px solid #7a2727;
+}
+
+.edit-expense-form .save-button:hover {
+  background-color: #7a2727;
+}
+
+.edit-expense-form .cancel-button {
+  background-color: #c18787;
+  color: white;
+  border: 2px solid #7a2727;
+}
+
+.edit-expense-form .cancel-button:hover {
+  background-color: #7a2727;
+}

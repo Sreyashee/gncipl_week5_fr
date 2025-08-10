@@ -1,0 +1,55 @@
+.trip-planner {
+  background: #2a2a3d;
+  color: #e0e0e0;
+  padding: 20px;
+  border-radius: 16px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #1e1e2f;
+  color: #e0e0e0;
+}
+
+.input-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.input-row input {
+  width: 60px;
+  padding: 5px;
+}
+
+.calculate-btn {
+  padding: 10px 20px;
+  background-color: #00c49f;
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.error {
+  color: #ff4d4d;
+  margin-top: 10px;
+}
+
+.result {
+  margin-top: 20px;
+}
+
+.result ul {
+  list-style: none;
+  padding: 0;
+}
+
